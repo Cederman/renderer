@@ -7,7 +7,7 @@ permissions:
 jobs:
   apple:
     if: github.repository == 'Cederman/renderer'
-    runs-on: macos-latest
+    runs-on: macos-26-intel
     timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
